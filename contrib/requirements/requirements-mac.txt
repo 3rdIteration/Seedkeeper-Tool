@@ -1,7 +1,7 @@
 PyQRCode==1.2.1 
 pypng==0.0.20  
 mnemonic==0.19
-ecdsa==0.15
+ecdsa==0.19.1
 pyscard==2.0.1
 pysatochip==0.12.3
 certifi
